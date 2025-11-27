@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.1.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.1.0 http://maven.apache.org/xsd/maven-4.1.0.xsd">
+    <parent/>
+    <groupId>com.github.silviuburceadev.puzzles.aoc</groupId>
+    <artifactId>advent-of-code</artifactId>
+    <packaging>pom</packaging>
+
+    <subprojects>
+        <subproject>year-2015</subproject>
+        <subproject>year-2016</subproject>
+        <subproject>year-2017</subproject>
+        <subproject>year-2018</subproject>
+        <subproject>year-2019</subproject>
+        <subproject>year-2020</subproject>
+        <subproject>year-2021</subproject>
+        <subproject>year-2022</subproject>
+        <subproject>year-2023</subproject>
+        <subproject>year-2024</subproject>
+        <subproject>year-2025</subproject>
+    </subprojects>
+
+</project>
